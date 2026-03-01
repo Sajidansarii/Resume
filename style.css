@@ -1,0 +1,13 @@
+.colour{
+    color: aqua;
+}
+
+.center{
+    text-align: center;
+    padding-bottom: 5px;
+    border-bottom: 2px solid aquamarine;
+}
+
+.bold{
+    font-weight: bold;
+}
